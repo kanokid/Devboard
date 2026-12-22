@@ -5944,6 +5944,12 @@
 		(uuid "cf586f49-d8b9-42e0-b2c5-dba28d015961")
 	)
 	(junction
+		(at 44.45 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf935618-d7c2-4a67-975b-d1f5af7cdee7")
+	)
+	(junction
 		(at 97.79 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6187,6 +6193,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 52.07) (xy 34.29 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06641156-a420-4d72-b038-360cbd4bd4d3")
+	)
+	(wire
+		(pts
 			(xy 96.52 55.88) (xy 102.87 55.88)
 		)
 		(stroke
@@ -6424,6 +6440,16 @@
 			(type default)
 		)
 		(uuid "12a93dc4-517c-43ac-ae2d-32036995480e")
+	)
+	(wire
+		(pts
+			(xy 44.45 44.45) (xy 44.45 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c72d52-89e9-4c0f-bca9-333406fba907")
 	)
 	(wire
 		(pts
@@ -6854,6 +6880,16 @@
 			(type default)
 		)
 		(uuid "321cae00-a8f0-4b2b-a245-33371e93cb7f")
+	)
+	(wire
+		(pts
+			(xy 29.21 44.45) (xy 44.45 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "333ed4cb-cb11-4cde-9dfe-5e12494701d6")
 	)
 	(wire
 		(pts
@@ -7814,6 +7850,16 @@
 			(type default)
 		)
 		(uuid "78bfb026-1283-46f2-8470-8fda4d067825")
+	)
+	(wire
+		(pts
+			(xy 34.29 50.8) (xy 34.29 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "793e8503-0643-4e3b-9907-b47e223a8169")
 	)
 	(wire
 		(pts
@@ -9757,6 +9803,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 157.48) (xy 24.13 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26f2b53-e42b-4243-9a91-730c83aa78ca")
+	)
+	(wire
+		(pts
 			(xy 102.87 44.45) (xy 110.49 44.45)
 		)
 		(stroke
@@ -9877,7 +9933,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 43.18) (xy 44.45 45.72)
+			(xy 44.45 43.18) (xy 44.45 44.45)
 		)
 		(stroke
 			(width 0)
@@ -9970,7 +10026,7 @@
 		)
 	)
 	(global_label "ROW7"
-		(shape input)
+		(shape output)
 		(at 57.15 86.36 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10161,7 +10217,7 @@
 			)
 		)
 	)
-	(global_label "MOSI"
+	(global_label "GPIO15"
 		(shape input)
 		(at 31.75 91.44 180)
 		(fields_autoplaced yes)
@@ -10173,7 +10229,7 @@
 		)
 		(uuid "09611a52-aebf-45d6-adb1-590e625b0399")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.1686 91.44 0)
+			(at 21.8705 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10186,7 +10242,7 @@
 		)
 	)
 	(global_label "ROW3"
-		(shape input)
+		(shape output)
 		(at 57.15 76.2 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10210,7 +10266,7 @@
 		)
 	)
 	(global_label "ROW1"
-		(shape input)
+		(shape output)
 		(at 57.15 71.12 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10306,7 +10362,7 @@
 		)
 	)
 	(global_label "ROW8"
-		(shape input)
+		(shape output)
 		(at 57.15 88.9 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10353,7 +10409,7 @@
 			)
 		)
 	)
-	(global_label "MISO"
+	(global_label "GPIO15"
 		(shape bidirectional)
 		(at 256.54 104.14 0)
 		(fields_autoplaced yes)
@@ -10365,7 +10421,7 @@
 		)
 		(uuid "29f1fbca-0cb6-421f-b2a1-5a94d1f57e5f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.2327 104.14 0)
+			(at 267.5308 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10426,7 +10482,7 @@
 		)
 	)
 	(global_label "COL1"
-		(shape input)
+		(shape output)
 		(at 57.15 50.8 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10546,7 +10602,7 @@
 		)
 	)
 	(global_label "COL2"
-		(shape input)
+		(shape output)
 		(at 57.15 53.34 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10594,7 +10650,7 @@
 		)
 	)
 	(global_label "COL3"
-		(shape input)
+		(shape output)
 		(at 57.15 55.88 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10642,7 +10698,7 @@
 		)
 	)
 	(global_label "COL4"
-		(shape input)
+		(shape output)
 		(at 57.15 58.42 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10690,7 +10746,7 @@
 		)
 	)
 	(global_label "ROW2"
-		(shape input)
+		(shape output)
 		(at 57.15 73.66 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10714,7 +10770,7 @@
 		)
 	)
 	(global_label "ROW4"
-		(shape input)
+		(shape output)
 		(at 57.15 78.74 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10834,7 +10890,7 @@
 		)
 	)
 	(global_label "COL8"
-		(shape input)
+		(shape output)
 		(at 57.15 68.58 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10930,7 +10986,7 @@
 		)
 	)
 	(global_label "COL7"
-		(shape input)
+		(shape output)
 		(at 57.15 66.04 0)
 		(fields_autoplaced yes)
 		(effects
@@ -11362,7 +11418,7 @@
 		)
 	)
 	(global_label "COL5"
-		(shape input)
+		(shape output)
 		(at 57.15 60.96 0)
 		(fields_autoplaced yes)
 		(effects
@@ -11602,7 +11658,7 @@
 		)
 	)
 	(global_label "ROW6"
-		(shape input)
+		(shape output)
 		(at 57.15 83.82 0)
 		(fields_autoplaced yes)
 		(effects
@@ -11698,7 +11754,7 @@
 		)
 	)
 	(global_label "ROW5"
-		(shape input)
+		(shape output)
 		(at 57.15 81.28 0)
 		(fields_autoplaced yes)
 		(effects
@@ -12658,7 +12714,7 @@
 		)
 	)
 	(global_label "COL6"
-		(shape input)
+		(shape output)
 		(at 57.15 63.5 0)
 		(fields_autoplaced yes)
 		(effects
@@ -12681,9 +12737,9 @@
 			)
 		)
 	)
-	(global_label "GPIO3"
+	(global_label "GPIO15"
 		(shape bidirectional)
-		(at 22.86 119.38 180)
+		(at 22.86 157.48 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12693,7 +12749,7 @@
 		)
 		(uuid "f180ae8c-a1bd-4a8e-b37a-c9011bbfdfa7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.0787 119.38 0)
+			(at 11.8692 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13631,6 +13687,87 @@
 			(project "Devboard"
 				(path "/8a7c24ce-8b71-4088-b941-28082cb7fffe"
 					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 29.21 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "173f600f-aec3-4957-afd0-8bf5a5d525b8")
+		(property "Reference" "R8"
+			(at 30.734 47.244 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 30.48 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 27.432 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 29.21 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7403de05-a28d-4043-8477-b9c4865d499f")
+		)
+		(pin "2"
+			(uuid "118e3324-c7b7-4e0b-a986-f5ab1b836eda")
+		)
+		(instances
+			(project "Devboard"
+				(path "/8a7c24ce-8b71-4088-b941-28082cb7fffe"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -18577,7 +18714,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
 			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -20689,7 +20826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D3.0mm"
 			(at 57.15 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -22543,7 +22680,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 118.11 77.47 0)
 			(hide yes)
 			(show_name no)

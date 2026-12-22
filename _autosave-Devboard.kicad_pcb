@@ -90,7 +90,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "00f34665-4567-42e5-a08a-bc2052c52fad")
-		(at 115.647069 140.048206)
+		(at 251.671765 90.163219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D45"
@@ -300,7 +300,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "03e61af5-ea5a-4035-a721-2a5d2cd3840e")
-		(at 107.547069 137.458206)
+		(at 243.571765 87.573219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D20"
@@ -510,7 +510,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "05b03adb-e836-4f1c-a897-3419460dd1dd")
-		(at 85.908245 91.126883)
+		(at 112.105985 81.196467)
 		(descr "Through hole straight pin header, 1x20, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x20 2.54mm single row")
 		(property "Reference" "J3"
@@ -939,7 +939,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "0c49aba9-d98d-477a-8780-78be554df1e6")
-		(at 103.497069 124.508206)
+		(at 239.521765 74.623219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D3"
@@ -1149,7 +1149,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "0ff071d7-edfb-4d36-b70a-5c7a352664a1")
-		(at 111.597069 129.688206)
+		(at 247.621765 79.803219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D29"
@@ -1359,7 +1359,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "12074cec-ce4c-4ff8-8ebc-a6b54331d537")
-		(at 103.497069 127.098206)
+		(at 239.521765 77.213219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D4"
@@ -1569,7 +1569,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "13fb0899-909b-49a4-b617-5d25698e0b8f")
-		(at 115.647069 145.228206)
+		(at 251.671765 95.343219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D47"
@@ -1779,7 +1779,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "15c3fe4b-d6b3-42a8-bc14-ee2d338492ab")
-		(at 70.248245 107.846883)
+		(at 65.186006 104.901179)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
@@ -1925,7 +1925,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1bb91c8c-f846-49c3-8ee5-15f0e15e02ef")
-		(at 123.747069 119.328206)
+		(at 259.771765 69.443219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D61"
@@ -2135,7 +2135,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1e31fdb3-b5ce-4071-b189-551f340900b5")
-		(at 107.547069 134.868206)
+		(at 243.571765 84.983219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D19"
@@ -2345,7 +2345,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "22a49096-cb11-4bb8-81ee-623440fe3f5d")
-		(at 115.647069 124.508206)
+		(at 251.671765 74.623219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D39"
@@ -2555,7 +2555,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "26d14df0-179f-4830-9dd8-88bc3dfda419")
-		(at 107.547069 121.918206)
+		(at 243.571765 72.033219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D14"
@@ -2765,7 +2765,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "275fcc7b-3c2d-450c-9ca9-6a26a644ab05")
-		(at 65.908245 91.126883)
+		(at 94.325985 81.196467)
 		(descr "Through hole straight pin header, 1x20, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x20 2.54mm single row")
 		(property "Reference" "J2"
@@ -3173,7 +3173,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(J2-Pin_20-Pad20)")
+			(net "GPIO15")
 			(pinfunction "Pin_20_20")
 			(pintype "passive")
 			(uuid "43ecf7de-91db-4076-b467-43b2b6389016")
@@ -3194,7 +3194,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "28f2cbab-ca64-48ae-a790-9a22953741f9")
-		(at 115.647069 127.098206)
+		(at 251.671765 77.213219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D40"
@@ -3404,7 +3404,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "2c6e9ceb-9144-4706-a23c-aa9e513e8497")
-		(at 111.597069 132.278206)
+		(at 247.621765 82.393219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D30"
@@ -3614,7 +3614,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "2cb71248-2441-4b4a-a937-dc487bae96db")
-		(at 103.497069 142.638206)
+		(at 239.521765 92.753219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D10"
@@ -3824,13 +3824,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2dc25f82-d0fd-4aa1-a395-4441bc3b3574")
-		(at 76.008245 107.756883)
+		(at 49.785668 92.133591)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "2961fcc1-1638-4a7f-971a-87dd575e6213")
+			(uuid "89212846-b4be-4bea-b1af-acade7cf6575")
 			(effects
 				(font
 					(size 1 1)
@@ -3841,7 +3841,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(uuid "af99c04c-d6d3-473e-a87e-5f40eda888dc")
+			(uuid "f44610c2-613c-42f4-8ee7-696311b045df")
 			(effects
 				(font
 					(size 1 1)
@@ -3853,7 +3853,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "954487f2-9b17-421c-aea0-fdd7a9181e36")
+			(uuid "d25ce5aa-9fb7-4b1a-a738-25757524b01c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3864,7 +3864,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "075e7c2b-a0df-4aec-83ab-156c90d9604e")
+			(uuid "02ba97ac-a198-412d-9499-583763993096")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3970,7 +3970,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3379acf1-de00-4fab-a05e-f57f3226e088")
-		(at 119.697069 134.868206)
+		(at 255.721765 84.983219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D55"
@@ -4180,7 +4180,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3776b3b9-2a1c-4873-bd66-6e53f992b8c0")
-		(at 77.348245 130.696883)
+		(at 171.70147 116.764947)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
@@ -4326,7 +4326,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "377b7316-ea94-4fe1-9ac9-aed95bbb057a")
-		(at 107.547069 142.638206)
+		(at 243.571765 92.753219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D22"
@@ -4536,7 +4536,7 @@
 	(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 		(layer "F.Cu")
 		(uuid "37b60bc5-50ea-484f-b151-3953eb58bc18")
-		(at 70.407709 133.787711)
+		(at 139.160891 148.599223)
 		(descr "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf")
 		(property "Reference" "Y1"
 			(at 0 -2.45 0)
@@ -4704,7 +4704,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "3940806e-8e71-4b5f-bb03-deaf3d79cfb2")
-		(at 72.72402 139.355165 90)
+		(at 167.077245 125.423229 90)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J4"
@@ -4944,7 +4944,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3bb35351-44db-4a45-b7a0-7cb0541bdd88")
-		(at 115.647069 119.328206)
+		(at 251.671765 69.443219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D37"
@@ -5154,7 +5154,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3c3b363b-9bff-439c-acbd-559e73ef479a")
-		(at 107.547069 145.228206)
+		(at 243.571765 95.343219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D23"
@@ -5364,7 +5364,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "3deb88dd-4f0c-4aa0-b9f1-55c78d2f987b")
-		(at 81.808245 131.666883)
+		(at 176.16147 117.734947)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
@@ -5734,7 +5734,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3e6b324d-4328-4ca0-bb78-0033f93ca93d")
-		(at 115.647069 147.818206)
+		(at 251.671765 97.933219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D48"
@@ -5944,7 +5944,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "45a40b8e-9732-402f-885a-45bd040b07ba")
-		(at 78.878245 101.846883)
+		(at 144.974321 149.235007)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C16"
@@ -6090,7 +6090,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "464685f3-6c34-451a-920e-ef5d4eaff7fb")
-		(at 123.747069 127.098206)
+		(at 259.771765 77.213219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D64"
@@ -6300,7 +6300,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "4a757ea0-5360-4a7e-920d-aa86d98885f7")
-		(at 73.138245 99.876883)
+		(at 66.429783 110.083241)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "C1"
@@ -6495,7 +6495,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4be4a79b-aa5d-4682-b41f-2ebd67e11296")
-		(at 70.248245 101.876883)
+		(at 65.186006 98.931179)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
@@ -6641,7 +6641,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4c01cf38-57b2-495b-b9b7-2fea5acf1db7")
-		(at 70.248245 103.866883)
+		(at 65.186006 100.921179)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
@@ -6787,7 +6787,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "53a7fd9a-b8f7-4cb3-a986-772007678b57")
-		(at 107.547069 119.328206)
+		(at 243.571765 69.443219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D13"
@@ -6997,7 +6997,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "56e7e931-0c15-43db-bb59-09a8c8447437")
-		(at 70.248245 111.826883)
+		(at 47.404095 114.486422)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
@@ -7143,7 +7143,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "58b9cd6f-3349-4a9d-9123-d0db114bbadf")
-		(at 103.497069 119.328206)
+		(at 239.521765 69.443219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D1"
@@ -7353,13 +7353,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "58ce0205-be91-4a6c-ba44-c4df2243e39a")
-		(at 76.008245 105.786883)
+		(at 49.785668 90.163591)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C10"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "de0db2f4-9959-435c-97a1-cee2a878a747")
+			(uuid "542ea10f-b455-47a5-a18a-0e09e214c168")
 			(effects
 				(font
 					(size 1 1)
@@ -7370,7 +7370,7 @@
 		(property "Value" "1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(uuid "9e7f6abf-1818-40c4-af36-2f8893a8fdb1")
+			(uuid "de3bf487-af20-4f00-9ee5-985f38a7a965")
 			(effects
 				(font
 					(size 1 1)
@@ -7382,7 +7382,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7f85c4b2-de1d-4832-acb6-5465f823a52c")
+			(uuid "7f9610c4-a0dc-4c36-a0b4-71925e02cc73")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7393,7 +7393,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1729d109-9dfe-4760-b27d-1edaed0fa448")
+			(uuid "e8908cd1-1ee8-4af1-bb6b-1aee12541033")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7499,7 +7499,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5adbbb7a-f13e-42df-a799-4849dce1b36a")
-		(at 107.547069 129.688206)
+		(at 243.571765 79.803219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D17"
@@ -7709,7 +7709,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5fa244f7-60f8-4300-bbda-a6c13fa01de1")
-		(at 103.497069 121.918206)
+		(at 239.521765 72.033219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D2"
@@ -7919,7 +7919,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5fbd7c35-dae3-4c63-a194-33f9a66bc725")
-		(at 119.697069 127.098206)
+		(at 255.721765 77.213219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D52"
@@ -8129,7 +8129,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "60b3d62f-c85e-46db-b8f6-ea0944493c1b")
-		(at 119.697069 121.918206)
+		(at 255.721765 72.033219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D50"
@@ -8339,7 +8339,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "639a441f-300e-44c9-aa10-7c5ba99e3dcb")
-		(at 115.647069 132.278206)
+		(at 251.671765 82.393219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D42"
@@ -8549,7 +8549,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "63d87b11-80a3-49bf-9b4f-1ccbd55c9e18")
-		(at 119.697069 132.278206)
+		(at 255.721765 82.393219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D54"
@@ -8759,13 +8759,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "64388a38-4b2b-4215-83d7-cba1c25e0423")
-		(at 73.138245 105.786883)
+		(at 66.429783 115.993241)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C4"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "dacbe97a-a70c-4f12-823a-0cd6ba033505")
+			(uuid "6893ed2c-a22f-41f8-bc18-a5f9417acf49")
 			(effects
 				(font
 					(size 1 1)
@@ -8776,7 +8776,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(uuid "d2b7bb9c-4901-470c-8fb2-2c4b18176d49")
+			(uuid "6ab93bfd-2384-4efb-aa87-84ed9b5d77a7")
 			(effects
 				(font
 					(size 1 1)
@@ -8788,7 +8788,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e0a1822b-094d-4195-990a-7b1f0d58dda5")
+			(uuid "2e1da6de-9646-43c7-bbcb-bd3c082c32ef")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8799,7 +8799,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8bf47545-d2fd-4023-b14f-a38d7a836460")
+			(uuid "7eda1b25-4549-46c7-a864-159f6c1e80e8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8905,7 +8905,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6530b12a-c322-46e7-bcaa-610bc892c9a5")
-		(at 76.008245 101.846883)
+		(at 70.655773 112.381837)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C8"
@@ -9051,7 +9051,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "675865dd-e0fb-4df3-b2a3-52d8faddee3b")
-		(at 107.547069 147.818206)
+		(at 243.571765 97.933219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D24"
@@ -9261,7 +9261,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "67a34b28-63fe-402b-a9e2-324c3d18c31b")
-		(at 119.697069 140.048206)
+		(at 255.721765 90.163219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D57"
@@ -9471,7 +9471,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "69d610df-f439-4e52-be5d-ccd6f313a95b")
-		(at 111.597069 142.638206)
+		(at 247.621765 92.753219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D34"
@@ -9678,10 +9678,119 @@
 			)
 		)
 	)
+	(footprint "TestPoint:TestPoint_Pad_D3.0mm"
+		(layer "F.Cu")
+		(uuid "6aeef2a9-fb40-4c10-9a1d-a1b61a631a4a")
+		(at 258.266283 49.350442)
+		(descr "SMD pad as test Point, diameter 3.0mm")
+		(tags "test point SMD pad")
+		(property "Reference" "TP1"
+			(at 0 -2.398 0)
+			(layer "F.SilkS")
+			(uuid "6094e35b-30ef-458f-b028-4cd7ad1221b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "DOUT"
+			(at 0 2.55 0)
+			(layer "F.Fab")
+			(uuid "02081be9-85fc-4fd3-b50e-8b07719b8f84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1716bf1e-15e6-4e69-98ac-47fdcad54bfb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc0af956-fd85-4ef3-9992-02bf100e7c37")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/a7e3e92f-266b-4b6f-a266-54345144089b")
+		(sheetname "/")
+		(sheetfile "Devboard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.75)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "29349a4f-cecf-4901-9d39-0d7b10be47e4")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f5e7a77e-958f-4546-a181-bd5f6a374484")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -2.4 0)
+			(layer "F.Fab")
+			(uuid "8209a25b-0cfa-469a-ba92-c06ae8068b60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd circle
+			(at 0 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask")
+			(net "Net-(U4-DOUT)")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "2baf7c00-8003-44d2-91cd-ece3efeabc60")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "6e29b2bf-4830-4afd-84d9-5e852bcb5813")
-		(at 123.747069 124.508206)
+		(at 259.771765 74.623219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D63"
@@ -9891,7 +10000,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "715cff92-173e-46f2-afa8-b1133d3000be")
-		(at 76.008245 99.876883)
+		(at 70.655773 110.411837)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
@@ -10037,7 +10146,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "72a4e25d-44cf-4935-8da7-e81661f3955e")
-		(at 111.597069 124.508206)
+		(at 247.621765 74.623219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D27"
@@ -10247,13 +10356,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "72d4617c-5e02-48fb-871b-8952aad41f36")
-		(at 78.878245 103.816883)
+		(at 73.816006 100.871179)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C17"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "38cbe7e6-a061-4da6-9ef6-915a3e1143ec")
+			(uuid "b5cf091c-33f4-4ff5-b447-aaac310b4484")
 			(effects
 				(font
 					(size 1 1)
@@ -10262,9 +10371,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.16 0)
+			(at 0.118462 0.915478 0)
 			(layer "F.Fab")
-			(uuid "05b9b303-88b8-48db-acc9-d1fd61b47e2c")
+			(uuid "aca03bf1-bf1d-495e-88b9-bd5b2da6092c")
 			(effects
 				(font
 					(size 1 1)
@@ -10276,7 +10385,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2635e7ef-2bf0-4060-8940-49c17e0291e3")
+			(uuid "513ac7fd-ba3a-4e09-a444-8bcdf7489a78")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10287,7 +10396,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "58c010bc-32d3-4fba-b941-78e58004926c")
+			(uuid "42f03a94-e3e3-497e-928d-d9b30e3f57b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10393,13 +10502,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7bac4e97-d0a7-4900-a039-bf85a5441316")
-		(at 76.008245 109.726883)
+		(at 49.785668 94.103591)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C12"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "735df7b0-a4dd-4035-9530-a10186d51602")
+			(uuid "3464e137-ce70-4375-8897-c05d93800864")
 			(effects
 				(font
 					(size 1 1)
@@ -10410,7 +10519,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(uuid "cd90813e-5e9a-40bf-bc18-73cba65ed787")
+			(uuid "1fa1bbad-3a11-46b3-be08-ff01d0116489")
 			(effects
 				(font
 					(size 1 1)
@@ -10422,7 +10531,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ca68578b-b2d3-4f0a-b3f2-3d067c2cfe83")
+			(uuid "6d0cb118-1861-4a3d-ac42-6534a6f0aa3e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10433,7 +10542,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "161c89d5-17fc-41bc-8de6-39fb90c3be4c")
+			(uuid "e2fc32ed-f9e6-460d-93f4-1e196c744e55")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10539,11 +10648,11 @@
 	(footprint "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "7f7b1e5a-2358-40d1-9ec6-53c6b365c2d2")
-		(at 73.968245 116.351883)
+		(at 168.32147 102.419947)
 		(descr "SOIC, 8 Pin (JEITA/EIAJ ED-7311-19 variation 08-001-BBA and Atmel/Microchip, 208 mils width, https://www.jeita.or.jp/japanese/standard/book/ED-7311-19/#target/page_no=21, https://ww1.microchip.com/downloads/en/DeviceDoc/20005045C.pdf#page=23, https://ww1.microchip.com/downloads/en/DeviceDoc/doc2535.pdf#page=162)")
 		(tags "SOIC SO P-SOP SOP SOP-8 SO SO-8 8S2 S2AE/F K04-056 CASE-751BE SO8W 8-Pin-SOIC PSA W8-2 W8-4 W8MS-1 FPT-8P-M08")
 		(property "Reference" "U3"
-			(at 0 -3.6 0)
+			(at 0.287036 -4.209478 0)
 			(layer "F.SilkS")
 			(uuid "1d5c13d0-20df-40f9-9780-cf326e0d612d")
 			(effects
@@ -10909,7 +11018,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8220e427-8385-4ab8-ad8c-d448c4f16524")
-		(at 70.248245 99.886883)
+		(at 65.186006 96.941179)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
@@ -11055,7 +11164,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "82a28358-57f2-490a-81cf-852535add13e")
-		(at 115.647069 142.638206)
+		(at 251.671765 92.753219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D46"
@@ -11265,7 +11374,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "82fadf79-5ae7-4422-bbd8-64ff7a0435f7")
-		(at 111.597069 147.818206)
+		(at 247.621765 97.933219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D36"
@@ -11475,7 +11584,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "855586ce-921a-40f2-9bec-8819c56ddea2")
-		(at 119.697069 147.818206)
+		(at 255.721765 97.933219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D60"
@@ -11685,13 +11794,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "874cc72e-3874-4472-8758-a66ef3983122")
-		(at 73.138245 107.756883)
+		(at 66.429783 117.963241)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C5"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "16bddc2f-784a-4411-b188-d73a39a7b0ad")
+			(uuid "b002fb8e-736e-49b2-9128-9d9fdbe1f340")
 			(effects
 				(font
 					(size 1 1)
@@ -11702,7 +11811,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(uuid "9517161f-f5c8-4f77-83bf-c7bb30cf9a35")
+			(uuid "bf92125a-f105-4b85-8f51-db1a1d7cb1a9")
 			(effects
 				(font
 					(size 1 1)
@@ -11714,7 +11823,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "05839fdc-a517-413c-963b-4d38d5bb817b")
+			(uuid "8cb51d36-7f7c-41f2-905d-36058d276a9c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11725,7 +11834,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d851df3b-4327-41ed-8eb8-ce568a6010ee")
+			(uuid "a98274b4-3aba-441d-92ff-6f5f6bd15bb5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11828,10 +11937,156 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "8ac71ee2-6af2-4a94-8111-1921d38ce2f5")
+		(at 257.746283 53.130442)
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R8"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "0f425836-7d46-4c42-9646-9b7bda8658fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "4405409b-fa0f-4365-882c-ac71e21d7098")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e2b61c7-9057-4054-86a3-78651fd959e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1221bb1-68b8-4123-bb63-2f68a00a8f9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/173f600f-aec3-4957-afd0-8bf5a5d525b8")
+		(sheetname "/")
+		(sheetfile "Devboard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.237258 -0.5225)
+			(end 0.237258 -0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "45f466ec-0067-43a6-898d-1c7be79297f2")
+		)
+		(fp_line
+			(start -0.237258 0.5225)
+			(end 0.237258 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7bb2f1db-e388-4729-8b71-d663c24ea730")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "3c86482b-3ac0-4146-a4e7-bfe0bac4560a")
+		)
+		(fp_rect
+			(start -0.8 -0.4125)
+			(end 0.8 0.4125)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "c344c222-0eb8-44db-9060-077a965f3326")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "cd177e25-07bc-4799-bbf7-3c4022890f37")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.825 0)
+			(size 0.8 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "+5V")
+			(pintype "passive")
+			(uuid "a695d518-c809-4fff-9616-a30cfca98f19")
+		)
+		(pad "2" smd roundrect
+			(at 0.825 0)
+			(size 0.8 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U4-ISET)")
+			(pintype "passive")
+			(uuid "d15467ff-2613-4d9e-99ca-1f427805270b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8f0c18d7-b1c6-4ad2-b576-8b2180c8799a")
-		(at 107.547069 124.508206)
+		(at 243.571765 74.623219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D15"
@@ -12041,7 +12296,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8fb93c6a-6981-479e-96c3-725378918ba4")
-		(at 115.647069 137.458206)
+		(at 251.671765 87.573219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D44"
@@ -12251,7 +12506,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8fd7f5bb-6544-4337-8977-8183a3b3b2da")
-		(at 119.697069 142.638206)
+		(at 255.721765 92.753219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D58"
@@ -12461,7 +12716,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "945f3756-04d1-42d0-9666-ed225904610d")
-		(at 111.597069 127.098206)
+		(at 247.621765 77.213219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D28"
@@ -12671,7 +12926,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "95796c3a-4315-4f5d-b6f2-2e06172bb176")
-		(at 78.878245 99.876883)
+		(at 144.974321 147.265007)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C15"
@@ -12817,7 +13072,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "978cb46b-9467-4fea-bd0d-db44acecc4f9")
-		(at 111.597069 134.868206)
+		(at 247.621765 84.983219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D31"
@@ -13027,7 +13282,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9efc999c-a15d-4c57-8ab0-4988564bba8f")
-		(at 107.547069 140.048206)
+		(at 243.571765 90.163219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D21"
@@ -13237,7 +13492,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a0e8fb99-7e52-4795-aab5-114fa789b96b")
-		(at 111.597069 119.328206)
+		(at 247.621765 69.443219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D25"
@@ -13447,7 +13702,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a0ea47ae-6ab5-41fa-9937-fe3ab518141c")
-		(at 111.597069 140.048206)
+		(at 247.621765 90.163219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D33"
@@ -13657,7 +13912,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a18d3aa7-4721-4fdc-8db6-c1b110da1252")
-		(at 103.497069 132.278206)
+		(at 239.521765 82.393219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D6"
@@ -13867,7 +14122,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a1dbf69d-28e8-422b-b8a8-d039e98582e1")
-		(at 73.138245 101.846883)
+		(at 66.429783 112.053241)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C2"
@@ -14013,7 +14268,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a2f88547-4fa7-4db9-974f-a9545ad38cf2")
-		(at 119.697069 124.508206)
+		(at 255.721765 74.623219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D51"
@@ -14223,7 +14478,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a56a5cc9-fe0e-4d5e-93ef-3df259903e04")
-		(at 103.497069 137.458206)
+		(at 239.521765 87.573219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D8"
@@ -14433,7 +14688,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a66d68be-f769-4238-b7be-082ffe9491d4")
-		(at 111.597069 121.918206)
+		(at 247.621765 72.033219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D26"
@@ -14643,13 +14898,13 @@
 	(footprint "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm"
 		(layer "F.Cu")
 		(uuid "a74d4f59-6d27-4070-9c1d-1faee1337f87")
-		(at 78.038245 124.426883)
+		(at 103.215985 107.326467)
 		(descr "QFN, 56 Pin (https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=607)")
 		(tags "QFN NoLead")
 		(property "Reference" "U1"
 			(at 0 -4.83 0)
 			(layer "F.SilkS")
-			(uuid "e388819b-7700-4bfd-8b0d-9a7ce58da675")
+			(uuid "24ff6c10-001d-4e21-8219-933ef7035ada")
 			(effects
 				(font
 					(size 1 1)
@@ -14660,7 +14915,7 @@
 		(property "Value" "RP2040"
 			(at 0 4.83 0)
 			(layer "F.Fab")
-			(uuid "68695707-207a-4d70-a2fd-d9ecc22da983")
+			(uuid "f72a4cbf-b15d-444b-a88f-24927f4fe0c1")
 			(effects
 				(font
 					(size 1 1)
@@ -14672,7 +14927,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "36021b82-92c7-4749-b9d5-af19805854bf")
+			(uuid "ddbd7530-ec63-410a-bb01-44f7c0d114a3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14683,7 +14938,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "77ab136c-5115-4f6e-a39a-bad75ce81b74")
+			(uuid "984813ca-2725-4244-975a-609d31e1f0c6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15224,7 +15479,7 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "MISO")
+			(net "GPIO15")
 			(pinfunction "GPIO15_18")
 			(pintype "bidirectional")
 			(uuid "9ba9b258-2d35-4e60-a11e-d0561b4a185c")
@@ -15636,7 +15891,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a8562c36-d740-48e7-ba67-25972dc039c8")
-		(at 111.597069 145.228206)
+		(at 247.621765 95.343219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D35"
@@ -15843,10 +16098,542 @@
 			)
 		)
 	)
+	(footprint "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
+		(layer "F.Cu")
+		(uuid "a94be20e-64de-4bed-ae89-e2d43f3ded94")
+		(at 249.286283 55.405442)
+		(descr "SOIC, 24 Pin (JEDEC MS-013AD, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_wide-rw/RW_24.pdf)")
+		(tags "SOIC SO")
+		(property "Reference" "U4"
+			(at 0 -8.65 0)
+			(layer "F.SilkS")
+			(uuid "e8355066-87b9-4253-91ed-7bec3996d295")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MAX7219"
+			(at 0 8.65 0)
+			(layer "F.Fab")
+			(uuid "6309c280-9171-4b84-a934-f7f833a27322")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2563f368-aa18-4b81-8e19-b162fb09601a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "8-Digit LED Display Driver"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e898dfa-e06a-45ae-a3f0-fda16a40e072")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "SOIC*7.5x15.4mm*P1.27mm* DIP*7.62mm*")
+		(path "/886a474f-4fae-4ba9-abe2-7c1916c83ccc")
+		(sheetname "/")
+		(sheetfile "Devboard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "18" "12" "13" "1" "19" "4" "9" "14" "16" "20" "23" "21" "15" "17"
+					"22" "2" "11" "6" "7" "3" "10" "5" "8" "24"
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.86 -7.81)
+			(end 3.86 -7.81)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "12a44709-7729-440f-a6ca-85950b1da626")
+		)
+		(fp_line
+			(start -3.86 -7.545)
+			(end -3.86 -7.81)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "59decbe7-ed59-4ef4-a0b8-4785758bf068")
+		)
+		(fp_line
+			(start -3.86 7.81)
+			(end -3.86 7.545)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c3492d5-eda0-4dfa-908d-942971c4a2c0")
+		)
+		(fp_line
+			(start 3.86 -7.81)
+			(end 3.86 -7.545)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0bd31387-5099-42b8-87c2-b275e0ac3b8e")
+		)
+		(fp_line
+			(start 3.86 7.545)
+			(end 3.86 7.81)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "213c3bc7-2531-4dc7-a002-243823425829")
+		)
+		(fp_line
+			(start 3.86 7.81)
+			(end -3.86 7.81)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "97a49555-8c24-4136-af69-b89cb1a82e27")
+		)
+		(fp_poly
+			(pts
+				(xy -4.65 -7.55) (xy -4.99 -8.02) (xy -4.31 -8.02)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "7c3708ab-38ed-4ae3-a04f-36006ee20907")
+		)
+		(fp_line
+			(start -5.93 -7.54)
+			(end -4 -7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2f1ac833-0a6a-4710-9239-46c480273817")
+		)
+		(fp_line
+			(start -5.93 7.54)
+			(end -5.93 -7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a523583b-4b08-4c3e-a0ff-3480c4bc0aab")
+		)
+		(fp_line
+			(start -4 -7.95)
+			(end 4 -7.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "351bb7a3-5513-490f-86cf-d694ec938e9e")
+		)
+		(fp_line
+			(start -4 -7.54)
+			(end -4 -7.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3f454365-b7d2-4c20-bf23-b590c22e75b9")
+		)
+		(fp_line
+			(start -4 7.54)
+			(end -5.93 7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b299c935-b3e9-43bd-a43f-bcafbe01b951")
+		)
+		(fp_line
+			(start -4 7.95)
+			(end -4 7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bdc439e6-45a8-4104-b786-edaf65246eea")
+		)
+		(fp_line
+			(start 4 -7.95)
+			(end 4 -7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "39e41446-80e2-4ccf-82db-ad3b5d4e0063")
+		)
+		(fp_line
+			(start 4 -7.54)
+			(end 5.93 -7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "79fcc14d-6092-4303-8433-ce2ee5a128e2")
+		)
+		(fp_line
+			(start 4 7.54)
+			(end 4 7.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "940c1c45-d70a-4370-b883-c1454cbb0da7")
+		)
+		(fp_line
+			(start 4 7.95)
+			(end -4 7.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "38aa3bae-fabb-46eb-b9e3-fe1b82f83e01")
+		)
+		(fp_line
+			(start 5.93 -7.54)
+			(end 5.93 7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ea79b98b-eb76-4b8e-b1d0-f57385fd6381")
+		)
+		(fp_line
+			(start 5.93 7.54)
+			(end 4 7.54)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "61ef28a1-7230-4e38-abce-668ce0722dd8")
+		)
+		(fp_poly
+			(pts
+				(xy -2.75 -7.7) (xy 3.75 -7.7) (xy 3.75 7.7) (xy -3.75 7.7) (xy -3.75 -6.7)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "28fb7ff0-bde7-4f4e-aaab-a69deea76e11")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "fb51279e-d237-4314-a183-ebadb652c50b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -4.65 -6.985)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GPIO3")
+			(pinfunction "DIN_1")
+			(pintype "input")
+			(uuid "b58626af-8d44-429d-9f38-be5da8037039")
+		)
+		(pad "2" smd roundrect
+			(at -4.65 -5.715)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW1")
+			(pinfunction "DIG_0_2")
+			(pintype "output")
+			(uuid "6f4f5cb3-1a0e-48c5-96ff-2c41062d9e56")
+		)
+		(pad "3" smd roundrect
+			(at -4.65 -4.445)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW5")
+			(pinfunction "DIG_4_3")
+			(pintype "output")
+			(uuid "13d377f7-d940-491a-8c85-086a47da9e72")
+		)
+		(pad "4" smd roundrect
+			(at -4.65 -3.175)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "GND_4")
+			(pintype "power_in")
+			(uuid "b4987c14-8f8a-475a-aa73-6832cc0d4261")
+		)
+		(pad "5" smd roundrect
+			(at -4.65 -1.905)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW7")
+			(pinfunction "DIG_6_5")
+			(pintype "output")
+			(uuid "896be104-b308-4754-910f-436bc02a632a")
+		)
+		(pad "6" smd roundrect
+			(at -4.65 -0.635)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW3")
+			(pinfunction "DIG_2_6")
+			(pintype "output")
+			(uuid "dfa90b3f-734f-4adf-b918-9c9b9f30809b")
+		)
+		(pad "7" smd roundrect
+			(at -4.65 0.635)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW4")
+			(pinfunction "DIG_3_7")
+			(pintype "output")
+			(uuid "c8e2686b-0d49-4a24-8feb-fcc5f4eeb37c")
+		)
+		(pad "8" smd roundrect
+			(at -4.65 1.905)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW8")
+			(pinfunction "DIG_7_8")
+			(pintype "output")
+			(uuid "01194f18-a7aa-4c06-943c-3882b615388e")
+		)
+		(pad "9" smd roundrect
+			(at -4.65 3.175)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "GND_9")
+			(pintype "passive")
+			(uuid "834fa21c-09b4-42c7-b202-8262a948a14b")
+		)
+		(pad "10" smd roundrect
+			(at -4.65 4.445)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW6")
+			(pinfunction "DIG_5_10")
+			(pintype "output")
+			(uuid "2d998bfc-49d5-4dcd-916e-28deb80f78fd")
+		)
+		(pad "11" smd roundrect
+			(at -4.65 5.715)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "ROW2")
+			(pinfunction "DIG_1_11")
+			(pintype "output")
+			(uuid "78519c15-f584-4905-881f-05d25ffa5539")
+		)
+		(pad "12" smd roundrect
+			(at -4.65 6.985)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GPIO5")
+			(pinfunction "LOAD_12")
+			(pintype "input")
+			(uuid "b3d6162d-e470-412a-b323-c151b26628dd")
+		)
+		(pad "13" smd roundrect
+			(at 4.65 6.985)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GPIO2")
+			(pinfunction "CLK_13")
+			(pintype "input")
+			(uuid "bbef8cb6-6d73-4d0d-b78c-ef4f44bef8af")
+		)
+		(pad "14" smd roundrect
+			(at 4.65 5.715)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL1")
+			(pinfunction "SEG_A_14")
+			(pintype "output")
+			(uuid "3a47d66d-83fd-4e9a-85c3-96661f6833ba")
+		)
+		(pad "15" smd roundrect
+			(at 4.65 4.445)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL6")
+			(pinfunction "SEG_F_15")
+			(pintype "output")
+			(uuid "8d831242-759a-4ac8-9a86-fb7ae0d1449a")
+		)
+		(pad "16" smd roundrect
+			(at 4.65 3.175)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL2")
+			(pinfunction "SEG_B_16")
+			(pintype "output")
+			(uuid "55fa3fea-2200-4ca1-9063-9fe4dc6cd3bd")
+		)
+		(pad "17" smd roundrect
+			(at 4.65 1.905)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL7")
+			(pinfunction "SEG_G_17")
+			(pintype "output")
+			(uuid "442c1c1b-b1f4-4a50-969b-6edb14d60d7b")
+		)
+		(pad "18" smd roundrect
+			(at 4.65 0.635)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U4-ISET)")
+			(pinfunction "ISET_18")
+			(pintype "input")
+			(uuid "fd697585-99f3-49af-bb70-88409ff232a2")
+		)
+		(pad "19" smd roundrect
+			(at 4.65 -0.635)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "+5V")
+			(pinfunction "V+_19")
+			(pintype "power_in")
+			(uuid "212f2766-b6bb-4f53-8546-3b7991ef3bfc")
+		)
+		(pad "20" smd roundrect
+			(at 4.65 -1.905)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL3")
+			(pinfunction "SEG_C_20")
+			(pintype "output")
+			(uuid "4432d321-6bce-4a8d-a4b7-f337ac9161a5")
+		)
+		(pad "21" smd roundrect
+			(at 4.65 -3.175)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL5")
+			(pinfunction "SEG_E_21")
+			(pintype "output")
+			(uuid "cb7801a7-06d3-4c59-9686-764d514df054")
+		)
+		(pad "22" smd roundrect
+			(at 4.65 -4.445)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL8")
+			(pinfunction "SEG_DP_22")
+			(pintype "output")
+			(uuid "fcaaf795-d33d-46b6-83fa-debc61da3a5f")
+		)
+		(pad "23" smd roundrect
+			(at 4.65 -5.715)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "COL4")
+			(pinfunction "SEG_D_23")
+			(pintype "output")
+			(uuid "6ac1ab4a-368d-4753-aefd-7486e0bc30ec")
+		)
+		(pad "24" smd roundrect
+			(at 4.65 -6.985)
+			(size 2.05 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U4-DOUT)")
+			(pinfunction "DOUT_24")
+			(pintype "output")
+			(uuid "6cf0beaf-1fd8-4a10-99fd-f4d9a3aa61d7")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-24W_7.5x15.4mm_P1.27mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ad8c7763-d7df-4adf-a6e1-04b55e0bb677")
-		(at 70.248245 109.836883)
+		(at 55.717114 118.966271)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R6"
@@ -15992,7 +16779,7 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b0bd5dca-8300-4212-a43b-dd189c19b9eb")
-		(at 77.348245 133.206883)
+		(at 171.70147 119.274947)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C14"
@@ -16138,7 +16925,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b63b6940-6d8d-4c3f-8f75-2691839f0b18")
-		(at 103.497069 140.048206)
+		(at 239.521765 90.163219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D9"
@@ -16348,7 +17135,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b886b9fe-1a65-44b2-bf33-b40461a987b5")
-		(at 73.138245 109.726883)
+		(at 73.376044 118.889604)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C6"
@@ -16494,7 +17281,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ba37f587-ee2b-4291-8baf-05d9df304e87")
-		(at 103.497069 134.868206)
+		(at 239.521765 84.983219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D7"
@@ -16704,7 +17491,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bc7c9997-bc78-42ad-88b2-dfc302596e66")
-		(at 119.697069 137.458206)
+		(at 255.721765 87.573219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D56"
@@ -16914,7 +17701,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c2aefff4-dd02-46bb-a488-7159e0f4e81d")
-		(at 111.597069 137.458206)
+		(at 247.621765 87.573219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D32"
@@ -17124,7 +17911,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c675c39e-ba85-4739-bb6a-84598e3503a1")
-		(at 115.647069 121.918206)
+		(at 251.671765 72.033219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D38"
@@ -17334,7 +18121,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c7463ad0-9eb6-4197-b6ca-0101de74048f")
-		(at 107.547069 132.278206)
+		(at 243.571765 82.393219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D18"
@@ -17544,7 +18331,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d051b099-0255-4ed8-9d96-4471f911f477")
-		(at 119.697069 145.228206)
+		(at 255.721765 95.343219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D59"
@@ -17754,7 +18541,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d36b8791-a665-4fc3-8830-f9f1f0bfd48e")
-		(at 103.497069 129.688206)
+		(at 239.521765 79.803219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D5"
@@ -17964,7 +18751,7 @@
 	(footprint "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
 		(layer "F.Cu")
 		(uuid "d4597095-cec0-4c3d-98a9-efad6a9adb68")
-		(at 71.057709 129.287711)
+		(at 165.410934 115.355775)
 		(descr "http://www.alps.com/prod/info/E/HTML/Tact/SurfaceMount/SKRK/SKRKAHE020.html")
 		(tags "SMD SMT button")
 		(property "Reference" "SW1"
@@ -18224,7 +19011,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d600e801-17dd-47f9-bb3b-635fb977a2cd")
-		(at 119.697069 119.328206)
+		(at 255.721765 69.443219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D49"
@@ -18434,13 +19221,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "d7d5031b-ccf6-44e3-b5b3-fdfc77c129af")
-		(at 76.008245 103.816883)
+		(at 70.655773 114.351837)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C9"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "23b24d04-90fe-47aa-9cb6-be197e94c07e")
+			(uuid "32f4fbfe-e825-4faa-b4d7-958175e777c0")
 			(effects
 				(font
 					(size 1 1)
@@ -18449,9 +19236,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.16 0)
+			(at 0.611999 1.217937 0)
 			(layer "F.Fab")
-			(uuid "13346152-e22d-4d7d-9f4f-1de684ce2475")
+			(uuid "3f562d22-aedf-428f-9e55-0bd3758fc1d8")
 			(effects
 				(font
 					(size 1 1)
@@ -18463,7 +19250,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f9a18a79-8e0a-4c7c-b392-745680f73da2")
+			(uuid "173f35ce-0e89-4880-adf0-3c6b38fd0dd9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18474,7 +19261,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "06be5af8-310f-469a-8fd7-402e184c45b2")
+			(uuid "e50182e3-e545-4c42-96bd-30ebe79eab8a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18580,7 +19367,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "dc5c4289-9d81-45cc-8460-cc7f76728a1f")
-		(at 115.647069 129.688206)
+		(at 251.671765 79.803219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D41"
@@ -18790,13 +19577,13 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "df5f9c81-53f5-4a77-beb7-6b4526ea84c1")
-		(at 73.138245 103.816883)
+		(at 66.429783 114.023241)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C3"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "4992a6cd-f8c3-4a74-9fa5-eafd48a0a4a4")
+			(uuid "7acc41ae-8570-43c8-a679-f3945a0fe08a")
 			(effects
 				(font
 					(size 1 1)
@@ -18807,7 +19594,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(uuid "fd3b3bb8-3a3d-47fa-bb2d-3d54f235c1a7")
+			(uuid "14505c53-2573-4d2d-aeb3-fb50f855468d")
 			(effects
 				(font
 					(size 1 1)
@@ -18819,7 +19606,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eb85cd4c-9e65-4e76-9370-3391672de4f8")
+			(uuid "e4f17490-8bce-42e4-9711-786af7e8744d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18830,7 +19617,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a0709cd-bf88-4dc2-b689-097f6bc2a847")
+			(uuid "dbd1beb6-6d14-44cb-af46-7b79afd5bc25")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18936,7 +19723,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e0759100-5cd1-436c-bf82-5d09011536b4")
-		(at 123.747069 121.918206)
+		(at 259.771765 72.033219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D62"
@@ -19146,11 +19933,11 @@
 	(footprint "footprints:HRO_TYPE-C-31-M-12"
 		(layer "F.Cu")
 		(uuid "e338bc30-f0e3-47e1-a256-c1c3853df16e")
-		(at 75.62299 91.400466 180)
+		(at 103.215985 81.926467 180)
 		(property "Reference" "J1"
 			(at -1.85 -7.205 0)
 			(layer "F.SilkS")
-			(uuid "6d6206a7-9889-4004-afd8-53b90ef7bffb")
+			(uuid "1d34096d-eef7-4d80-a731-c086b7e1af72")
 			(effects
 				(font
 					(size 1 1)
@@ -19161,7 +19948,7 @@
 		(property "Value" "USB_C_Receptacle_USB2.0_14P"
 			(at 6.405 3.685 0)
 			(layer "F.Fab")
-			(uuid "3dde5033-f89f-411c-9e8c-efcbedb95ff9")
+			(uuid "eb5e4ba7-11e7-4b72-8d6f-050a36184b27")
 			(effects
 				(font
 					(size 1 1)
@@ -19173,7 +19960,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eb4841b7-b447-4776-a1ed-6dadd01bfc71")
+			(uuid "77c2e146-ea28-4394-bde4-0e82bd983b16")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19184,7 +19971,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6f9b8eef-5320-4e97-b7c0-145078b1d017")
+			(uuid "0bae8387-eeee-48f0-8215-2b402c26fd5f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19667,7 +20454,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e6b08695-7a68-43a0-bb28-52dae6d19806")
-		(at 119.697069 129.688206)
+		(at 255.721765 79.803219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D53"
@@ -19877,7 +20664,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ee4fccdb-bc90-4a27-91f8-00a682a53887")
-		(at 115.647069 134.868206)
+		(at 251.671765 84.983219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D43"
@@ -20087,7 +20874,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f3750200-9d0b-423a-94df-3b78858af77c")
-		(at 107.547069 127.098206)
+		(at 243.571765 77.213219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D16"
@@ -20297,7 +21084,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f399af78-89f6-487c-8f7a-268e73fa8e34")
-		(at 70.248245 105.856883)
+		(at 65.186006 102.911179)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
@@ -20443,7 +21230,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f61f8d39-8238-4112-866b-37104e26ce74")
-		(at 103.497069 147.818206)
+		(at 239.521765 97.933219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D12"
@@ -20653,7 +21440,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "fa7574f8-bea8-4a40-b7b0-dc527c1035d8")
-		(at 103.497069 145.228206)
+		(at 239.521765 95.343219)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D11"
@@ -20860,97 +21647,100 @@
 			)
 		)
 	)
+	(gr_rect
+		(start 92.715985 79.826467)
+		(end 113.715985 130.826467)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "9692ce7d-d9f0-40b5-9df5-770956804f1c")
+	)
 	(segment
-		(start 114.859569 147.818206)
-		(end 114.859569 119.328206)
+		(start 250.884265 97.933219)
+		(end 250.884265 69.443219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "")
 		(uuid "00c9a34f-a14b-4e2f-a92d-9d506dd971cf")
 	)
 	(segment
-		(start 122.959569 147.818206)
-		(end 122.959569 129.688206)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "")
-		(uuid "b2ecbdfe-35e6-498c-8712-bf934815b71e")
-	)
-	(segment
-		(start 108.334569 147.818206)
-		(end 108.334569 145.228206)
+		(start 244.359265 97.933219)
+		(end 244.359265 95.343219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "")
 		(uuid "b9f6e469-34df-488c-8a83-fcb5f719318b")
 	)
 	(segment
-		(start 106.759569 127.098206)
-		(end 106.759569 119.328206)
+		(start 242.784265 77.213219)
+		(end 242.784265 69.443219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "")
 		(uuid "c34d91bc-bea5-4b75-ad8f-c9e417aea185")
 	)
 	(segment
-		(start 104.284569 119.328206)
-		(end 106.759569 119.328206)
+		(start 240.309265 69.443219)
+		(end 242.784265 69.443219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "")
 		(uuid "cade33df-f773-4ca0-9d47-9c2d6df0b5f3")
 	)
 	(segment
-		(start 106.759569 147.818206)
-		(end 106.759569 129.688206)
+		(start 242.784265 97.933219)
+		(end 242.784265 79.803219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "ROW3")
 		(uuid "081fe64d-d722-45dd-8205-b9100ace2f97")
 	)
 	(segment
-		(start 102.709569 119.328206)
-		(end 102.709569 137.458206)
+		(start 238.734265 69.443219)
+		(end 238.734265 87.573219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "ROW1")
 		(uuid "6b5c3102-cb1d-45d1-bc77-87dd3f5572a0")
 	)
 	(segment
-		(start 110.809569 119.328206)
-		(end 110.809569 137.458206)
+		(start 246.834265 69.443219)
+		(end 246.834265 87.573219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "ROW4")
 		(uuid "d3841413-89ba-48cc-a294-6713e4ecb5ef")
 	)
 	(segment
-		(start 118.909569 147.818206)
-		(end 118.909569 140.048206)
+		(start 254.934265 97.933219)
+		(end 254.934265 90.163219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "ROW8")
 		(uuid "dfdf420c-70d5-42fc-b911-32555bac66c6")
 	)
 	(segment
-		(start 110.809569 147.818206)
-		(end 110.809569 140.048206)
+		(start 246.834265 97.933219)
+		(end 246.834265 90.163219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "ROW5")
 		(uuid "231e0172-1fe1-46c5-9019-c814b571edbf")
 	)
 	(segment
-		(start 102.709569 147.818206)
-		(end 102.709569 140.048206)
+		(start 238.734265 97.933219)
+		(end 238.734265 90.163219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "ROW2")
 		(uuid "539ffcef-cc73-47e0-8f20-f5f6b8c47d91")
 	)
 	(segment
-		(start 118.909569 119.328206)
-		(end 118.909569 137.458206)
+		(start 254.934265 69.443219)
+		(end 254.934265 87.573219)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "ROW7")
